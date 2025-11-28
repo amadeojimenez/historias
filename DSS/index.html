@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSS Chat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="menu-btn">☰</button>
+    <div id="cover-screen">
+        <img src="dss.png" alt="Deep Space Specialist" id="cover-img">
+        <h1>Deep Space Specialist</h1>
+        <div class="cover-buttons">
+            <button id="start-btn">Start</button>
+            <button id="restart-btn" style="display: none;">Restart</button>
+        </div>
+    </div>
+
+    <div id="chat-container"></div>
+    <div id="controls" style="display: none;">
+        <button id="next-btn">Next</button>
+    </div>
+
+    <div id="menu-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <!-- <h2>Menu</h2> -->
+            <ul>
+                <li><a href="#" id="opt-home">Home</a></li>
+                <li><a href="#" id="opt-about">About</a></li>
+                <li>
+                    
+                    <select id="lang-select">
+                        <option value="es" selected>Español</option>
+                        <option value="de">Deutsch</option>
+                        <option value="en">English</option>
+                    </select>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="restart-modal" class="modal">
+        <div class="modal-content">
+            <h2>Restart Story?</h2>
+            <p>All progress will be lost.</p>
+            <div class="modal-buttons">
+                <button id="confirm-restart-btn" class="modal-btn">Yes, Restart</button>
+                <button id="cancel-restart-btn" class="modal-btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="about-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-about-btn" style="float:right; cursor:pointer; font-size:28px;">&times;</span>
+            <h2>About</h2>
+            <p>Written by:<br><span class="about-highlight">Amadeo Jiménez</span></p>
+            <p>Email:<br><a href="mailto:amadeo.j@gmail.com">amadeo.j@gmail.com</a></p>
+            <p>© 2025 Amadeo Jiménez — Todos los derechos reservados.</p>
+        </div>
+    </div>
+
+    <script src="data_es.js"></script>
+    <script src="data_de.js"></script>
+    <script src="data_en.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
